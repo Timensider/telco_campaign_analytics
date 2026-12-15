@@ -83,7 +83,9 @@ I then repeated the simulation 20 more times with different random draws, and tr
 
 The KPI calculations also exist in Google BigQuery's SQL (`sql/bigquery/campaign_kpis.sql`). I ran them in the free BigQuery sandbox, and the results matched the local pipeline.
 
-![KPI results in BigQuery](docs/bigquery_result.png)
+![KPI results in BigQuery](docs/big_query_result_01.png)
+
+![Checking the BigQuery results against the local pipeline](docs/big_query_result_02.png)
 
 ## Run it
 
