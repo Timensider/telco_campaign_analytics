@@ -1,5 +1,8 @@
 # Telco customer and campaign analytics
 
+**Eszter Varga – Data Scientist**  
+GitHub: [@Timensider](https://github.com/Timensider)
+
 This project looks at the customers of a telecom company and asks practical questions a marketing team would ask: who is likely to leave, who is worth the most, whether a discount to keep customers pays off, and which marketing channels really bring in sales.
 
 **The data.** The customers are real: IBM's public Telco Customer Churn sample, 7,043 customers of a fictional US operator. The two marketing campaigns are simulated on top of these customers. I simulated them on purpose: when I set the true effect of each offer and channel myself, I can check whether the analysis finds it. With real campaign data nobody knows the right answer, so a method can look convincing and still be wrong.
@@ -47,7 +50,7 @@ This project looks at the customers of a telecom company and asks practical ques
 
 ![Notebook workflow](docs/notebook_workflow.png)
 
-The work runs in seven notebooks. Each one runs a step of the analysis, shows the results and ends with findings.
+The work runs in seven notebooks, opened in order. Each one runs a step of the analysis, shows the results and ends with findings.
 
 | Notebook | Question | Methods |
 |---|---|---|
@@ -91,6 +94,8 @@ python run_all.py
 
 The data is downloaded automatically the first time. The robustness check is slower and runs separately: `python src/s08_robustness.py`.
 
+To follow the analysis step by step, open the notebooks in `notebooks/` with JupyterLab and run them in order, from 1 to 7.
+
 ## Limitations
 
 - **The campaigns are simulated.** The results show what the methods can and cannot find under my assumptions. They say nothing about how real customers would respond.
@@ -101,6 +106,10 @@ The data is downloaded automatically the first time. The robustness check is slo
 ## Tools
 
 Python (pandas, scikit-learn, matplotlib), SQL (DuckDB, BigQuery), Git. Result tables are also saved as CSV files ready for Power BI.
+
+## How this project was made
+
+I built this project with the help of an AI assistant (Claude, by Anthropic).
 
 ## Data source
 
