@@ -1,0 +1,9 @@
+segment,group,customers,churners,churn_rate_90d,cost_usd,mean_clv
+DSL mid-value,control,356,50.0,0.1404,0.0,468.65
+DSL mid-value,offer,831,75.0,0.0903,18081.48,480.54
+"Fiber, early tenure",control,304,94.0,0.3092,0.0,403.75
+"Fiber, early tenure",offer,709,155.0,0.2186,22095.49,408.08
+Loyal bundlers,control,468,17.0,0.0363,0.0,1202.96
+Loyal bundlers,offer,1093,46.0,0.0421,41960.12,1208.09
+Phone-only basics,control,424,28.0,0.066,0.0,301.67
+Phone-only basics,offer,989,34.0,0.0344,9575.28,303.39

@@ -1,0 +1,2 @@
+targeted_conversion_rate,holdout_conversion_rate,incremental_conversions,incremental_ci_low,incremental_ci_high,conversions_credited_by_attribution,campaign_cost_usd,incremental_cpa_usd,incremental_margin_usd,roi
+0.1139,0.0325,202.1976,140.4549,260.1491,283,2186.69,10.8146,14558.2272,5.6577

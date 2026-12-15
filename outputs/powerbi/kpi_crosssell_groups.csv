@@ -1,0 +1,3 @@
+group,customers,conversions,conversion_rate
+targeted,2484,283,0.1139
+holdout,277,9,0.0325

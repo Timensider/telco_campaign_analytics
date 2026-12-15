@@ -1,0 +1,13 @@
+# Install everything with:  pip install -r requirements.txt
+
+# ---- Needed to run the pipeline (python run_all.py) ----
+pandas>=2.2          # tables; 2.x needed for the date check in dq_checks.py
+numpy>=1.26          # numbers and random draws
+scikit-learn>=1.4    # k-means, churn models, cross-validation
+duckdb>=1.0          # SQL KPI layer
+pyarrow>=15          # reading and writing .parquet files (used by pandas)
+matplotlib>=3.8      # charts
+
+# ---- Needed for the notebooks ----
+jupyterlab>=4.0      # to open and run the notebooks
+jinja2>=3.1          # formatted tables in the notebooks (pandas .style)

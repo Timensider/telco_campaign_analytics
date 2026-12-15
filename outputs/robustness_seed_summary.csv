@@ -1,0 +1,13 @@
+check,result,note
+Runs,20,
+"Retention: true uplift, range (pp)",3.9 to 4.0,
+"Retention: estimated uplift, range (pp)",2.2 to 5.4,
+Retention: runs where the whole offer lost money (estimate),20 of 20,
+Retention: intervals containing the truth,348 of 360,96.7%; about 95% expected
+Cross-sell: holdout interval contains the true extra sales,19 of 20,about 95% expected
+"Cross-sell: holdout estimate minus truth, mean (sales)",-2,spread (std) 26
+"Attribution, last_click: mean error (pp) / runs with correct ranking",9.2 / 0 of 20,
+"Attribution, last_touch: mean error (pp) / runs with correct ranking",8.4 / 0 of 20,
+"Attribution, first_touch: mean error (pp) / runs with correct ranking",5.2 / 0 of 20,
+"Attribution, linear: mean error (pp) / runs with correct ranking",6.9 / 3 of 20,
+"Attribution, markov: mean error (pp) / runs with correct ranking",8.3 / 0 of 20,

@@ -1,0 +1,2 @@
+true_incremental_conversions,holdout_estimate,holdout_ci_low,holdout_ci_high,ci_covers_truth,conversions_credited_by_any_attribution_method,expected_organic_conversions_in_targeted_group
+217.6,202.2,140.5,260.1,True,283.0,66.6

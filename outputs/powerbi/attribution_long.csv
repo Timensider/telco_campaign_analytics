@@ -1,0 +1,26 @@
+channel,method,credited_conversions
+email,last_click,71.0
+sms,last_click,38.0
+app_push,last_click,38.0
+paid_social,last_click,14.0
+(no touch / organic),last_click,122.0
+email,last_touch,52.0
+sms,last_touch,96.0
+app_push,last_touch,46.0
+paid_social,last_touch,80.0
+(no touch / organic),last_touch,9.0
+email,first_touch,101.0
+sms,first_touch,68.0
+app_push,first_touch,55.0
+paid_social,first_touch,50.0
+(no touch / organic),first_touch,9.0
+email,linear,69.68
+sms,linear,81.98
+app_push,linear,53.98
+paid_social,linear,68.37
+(no touch / organic),linear,9.0
+email,markov,59.93
+sms,markov,79.81
+app_push,markov,65.04
+paid_social,markov,69.22
+(no touch / organic),markov,9.0

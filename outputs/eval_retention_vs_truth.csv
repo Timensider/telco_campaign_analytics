@@ -1,0 +1,6 @@
+segment,true_uplift_pp,estimated_uplift_pp,ci_low_pp,ci_high_pp,ci_covers_truth,true_net_value_usd,estimated_net_value_usd,net_ci_low_usd,net_ci_high_usd,net_ci_covers_truth,recommendation
+DSL mid-value,5.183,5.02,1.087,9.274,True,-4132.2,-3861.872,-15002.001,8188.839,True,Borderline: pays back only if the effect is at the upper end; test a cheaper offer
+"Fiber, early tenure",11.363,9.059,3.182,15.027,True,4566.713,-90.49,-14366.214,14405.639,True,Borderline: pays back only if the effect is at the upper end; test a cheaper offer
+Loyal bundlers,0.595,-0.576,-2.562,1.529,True,-37296.808,-48390.999,-70554.727,-24888.777,True,"Exclude: no clear effect, and the discount costs more than it saves"
+Phone-only basics,1.26,3.166,0.605,5.962,True,-7164.521,-2451.616,-8213.985,3840.882,True,Borderline: pays back only if the effect is at the upper end; test a cheaper offer
+All customers,3.937,3.619,1.787,5.405,True,-44026.815,-37767.19,-65074.329,-11150.164,True,

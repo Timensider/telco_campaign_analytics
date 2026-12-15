@@ -1,0 +1,16 @@
+margin,risk_band,net_value_usd,net_ci,verdict
+40%,1 low (bottom 50%),-39164,"-53,383 to -24,741",Exclude
+40%,2 medium (next 30%),-12483,"-24,489 to 341",Borderline
+40%,3 high (top 20%),-5278,"-12,893 to 2,335",Borderline
+40%,All customers,-55749,"-74,504 to -36,813",
+60%,1 low (bottom 50%),-36169,"-57,499 to -14,536",Exclude
+60%,2 medium (next 30%),-5264,"-23,273 to 13,973",Borderline
+60%,3 high (top 20%),1902,"-9,520 to 13,322",Borderline
+60%,All customers,-37767,"-65,900 to -9,363",
+80%,1 low (bottom 50%),-33175,"-61,615 to -4,331",Exclude
+80%,2 medium (next 30%),1955,"-22,057 to 27,604",Borderline
+80%,3 high (top 20%),9082,"-6,147 to 24,309",Borderline
+80%,All customers,-19785,"-57,296 to 18,087",
+40%,Cross-sell campaign (ROI),7519,,ROI 3.4
+60%,Cross-sell campaign (ROI),12372,,ROI 5.7
+80%,Cross-sell campaign (ROI),17224,,ROI 7.9

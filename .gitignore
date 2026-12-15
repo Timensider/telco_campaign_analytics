@@ -1,0 +1,9 @@
+data/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# ---- Local-only files ----
+docs/*.md
+!docs/data_dictionary.md
+!docs/kpi_dictionary.md
+notebooks/data_download.ipynb

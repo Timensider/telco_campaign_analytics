@@ -1,0 +1,5 @@
+segment,customers,arpu,p_churn,clv_mean,clv_total,clv_share
+Loyal bundlers,1726,88.97,0.08,1191.94,2057282.71,0.521
+DSL mid-value,1614,50.87,0.26,428.21,691124.72,0.175
+"Fiber, early tenure",2177,86.49,0.55,345.34,751800.88,0.19
+Phone-only basics,1526,21.08,0.07,295.42,450804.82,0.114

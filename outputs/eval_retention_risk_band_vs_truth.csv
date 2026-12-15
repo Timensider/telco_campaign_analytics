@@ -1,0 +1,5 @@
+risk_band,true_uplift_pp,estimated_uplift_pp,ci_low_pp,ci_high_pp,ci_covers_truth,true_net_value_usd,estimated_net_value_usd,net_ci_low_usd,net_ci_high_usd,net_ci_covers_truth,recommendation
+1 low (bottom 50%),0.141,0.576,-0.792,1.964,True,-44346.134,-36169.326,-57499.056,-14535.912,True,"Exclude: no clear effect, and the discount costs more than it saves"
+2 medium (next 30%),4.401,4.037,0.68,7.623,True,-5594.974,-5263.757,-23273.251,13972.712,True,Borderline: pays back only if the effect is at the upper end; test a cheaper offer
+3 high (top 20%),12.731,10.558,4.96,16.156,True,5914.293,1902.007,-9520.069,13321.873,True,Borderline: pays back only if the effect is at the upper end; test a cheaper offer
+All customers,3.937,3.619,1.732,5.525,True,-44026.815,-37767.19,-65899.822,-9362.721,True,

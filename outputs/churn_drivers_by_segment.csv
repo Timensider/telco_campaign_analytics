@@ -1,0 +1,17 @@
+segment,feature,coef,direction
+DSL mid-value,tenure,-0.686,lowers churn
+DSL mid-value,Contract_One year,-0.588,lowers churn
+DSL mid-value,PaymentMethod_Electronic check,0.458,raises churn
+DSL mid-value,PaymentMethod_Credit card (automatic),0.23,raises churn
+"Fiber, early tenure",Contract_One year,-0.956,lowers churn
+"Fiber, early tenure",tenure,-0.703,lowers churn
+"Fiber, early tenure",PaymentMethod_Electronic check,0.263,raises churn
+"Fiber, early tenure",PaymentMethod_Credit card (automatic),-0.218,lowers churn
+Loyal bundlers,Contract_Two year,-1.284,lowers churn
+Loyal bundlers,arpu,0.413,raises churn
+Loyal bundlers,PaymentMethod_Electronic check,0.384,raises churn
+Loyal bundlers,InternetService_Fiber optic,0.299,raises churn
+Phone-only basics,Contract_Two year,-1.535,lowers churn
+Phone-only basics,Contract_One year,-1.311,lowers churn
+Phone-only basics,tenure,-1.082,lowers churn
+Phone-only basics,PaymentMethod_Credit card (automatic),-0.684,lowers churn

@@ -1,0 +1,4 @@
+risk_band,Target,Borderline,Exclude
+1 low (bottom 50%),0,1,19
+2 medium (next 30%),0,18,2
+3 high (top 20%),4,16,0

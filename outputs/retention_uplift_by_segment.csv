@@ -1,0 +1,6 @@
+segment,offered,control,churn_offer,churn_control,uplift_pp,uplift_ci_low_pp,uplift_ci_high_pp,customers_saved,clv_avg_usd,clv_saved_customer_usd,cost_usd,naive_net_value_usd,net_value_usd,net_ci_low_usd,net_ci_high_usd,roi,recommendation
+DSL mid-value,831,356,0.0903,0.1404,5.0197,1.0871,9.2737,41.7135,480.5366,340.8876,18081.48,1963.3755,-3861.8718,-15002.0012,8188.8392,-0.2136,Borderline: pays back only if the effect is at the upper end; test a cheaper offer
+"Fiber, early tenure",709,304,0.2186,0.3092,9.0593,3.1821,15.0272,64.2303,408.0813,342.5955,22095.49,4115.6766,-90.4899,-14366.214,14405.6392,-0.0041,Borderline: pays back only if the effect is at the upper end; test a cheaper offer
+Loyal bundlers,1093,468,0.0421,0.0363,-0.5761,-2.5617,1.5294,-6.297,1208.0941,1021.2594,41960.12,-49567.4987,-48390.9989,-70554.7272,-24888.777,-1.1533,"Exclude: no clear effect, and the discount costs more than it saves"
+Phone-only basics,989,424,0.0344,0.066,3.166,0.605,5.9625,31.3113,303.3875,227.5108,9575.28,-75.8173,-2451.6159,-8213.9846,3840.8824,-0.256,Borderline: pays back only if the effect is at the upper end; test a cheaper offer
+All customers,3622,1552,0.0856,0.1218,3.619,1.7871,5.4047,131.0812,637.5352,411.5402,91712.37,-8143.4974,-37767.1902,-65074.3289,-11150.1636,-0.4118,

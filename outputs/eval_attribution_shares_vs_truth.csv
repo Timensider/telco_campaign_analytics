@@ -1,0 +1,5 @@
+channel,last_click,last_touch,first_touch,linear,markov,truth
+email,0.441,0.19,0.369,0.254,0.219,0.325
+sms,0.236,0.35,0.248,0.299,0.291,0.357
+app_push,0.236,0.168,0.201,0.197,0.237,0.198
+paid_social,0.087,0.292,0.182,0.25,0.253,0.12

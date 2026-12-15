@@ -1,0 +1,5 @@
+channel,customers_reached,touches_sent,delivered,engaged,clicks,cost_usd,delivery_rate,engagement_rate,ctr,click_to_engage_rate,cost_per_click
+app_push,1563,5983,5397,2410,163,10.79,0.9021,0.4465,0.0302,0.0676,0.07
+email,2135,6271,6078,1330,164,60.78,0.9692,0.2188,0.027,0.1233,0.37
+paid_social,983,6456,6456,3494,35,77.47,1.0,0.5412,0.0054,0.01,2.21
+sms,1452,2816,2753,2376,93,137.65,0.9776,0.8631,0.0338,0.0391,1.48

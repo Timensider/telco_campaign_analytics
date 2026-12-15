@@ -1,0 +1,4 @@
+check,value
+kmeans_restart_ARI_min,0.996
+kmeans_restart_ARI_mean,0.998
+kmeans_vs_gmm_ARI,0.471

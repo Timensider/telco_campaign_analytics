@@ -1,0 +1,5 @@
+risk_band,offered,control,churn_offer,churn_control,uplift_pp,uplift_ci_low_pp,uplift_ci_high_pp,customers_saved,clv_avg_usd,clv_saved_customer_usd,cost_usd,naive_net_value_usd,net_value_usd,net_ci_low_usd,net_ci_high_usd,roi,recommendation
+1 low (bottom 50%),1816,771,0.0215,0.0272,0.5762,-0.7919,1.9637,10.463,845.2938,858.5218,45152.07,-36307.7317,-36169.3259,-57499.0561,-14535.9117,-0.8011,"Exclude: no clear effect, and the discount costs more than it saves"
+2 medium (next 30%),1079,473,0.0992,0.1395,4.0369,0.6799,7.6226,43.5581,520.4853,497.2022,26920.96,-4249.5899,-5263.757,-23273.2513,13972.7125,-0.1955,Borderline: pays back only if the effect is at the upper end; test a cheaper offer
+3 high (top 20%),727,308,0.2256,0.3312,10.5584,4.9599,16.1558,76.7597,292.2909,280.6334,19639.34,2796.832,1902.0067,-9520.0687,13321.8726,0.0968,Borderline: pays back only if the effect is at the upper end; test a cheaper offer
+All customers,3622,1552,0.0856,0.1218,3.619,1.7317,5.5246,131.0812,637.5352,411.5402,91712.37,-8143.4974,-37767.1902,-65899.8223,-9362.7214,-0.4118,
